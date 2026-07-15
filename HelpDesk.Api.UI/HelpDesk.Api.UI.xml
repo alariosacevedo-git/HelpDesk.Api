@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>HelpDesk.Api.UI</name>
+    </assembly>
+    <members>
+        <member name="M:HelpDesk.Api.UI.Controllers.AccountsController.Login(HelpDesk.Api.Data.Dto.UserLoginDto)">
+            <summary>
+            User Login - Authentication and Authorization
+            </summary>
+            <returns>User's data, User's roles, User's Json Token and SignIn results</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.AccountsController.Register(HelpDesk.Api.Data.Dto.UserRegistrationDto)">
+            <summary>
+            Account Registration - Create a new user account
+            </summary>
+            <returns>Account Data</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.UsersController.List">
+            <summary>
+            Get a list of entities: UserDto
+            </summary>
+            <returns>List of UserDto</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.UsersController.Create(HelpDesk.Api.Data.Dto.UserDto)">
+            <summary>
+            Create a new entity: UserDto
+            </summary>
+            <returns>UserDto</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.UsersController.GetUser(System.String)">
+            <summary>
+            Gets a single entity by identifier: UserDto
+            </summary>
+            <param name="userId"></param>
+            <returns>UserDto</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.UsersController.UpdateUser(System.String,HelpDesk.Api.Data.Dto.UserDto)">
+            <summary>
+            Update the entity: UserDto
+            </summary>
+            <param name="userId">userId</param>
+            <returns>UserDto</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.UsersController.DeleteUser(System.String)">
+            <summary>
+            Delete the entity: UserDto
+            </summary>
+            <param name="userId">userId</param>
+            <returns>Bool</returns>
+        </member>
+        <member name="M:HelpDesk.Api.UI.Controllers.UsersController.SearchUsers(System.String,System.Int32,System.Int32)">
+            <summary>
+            Find entities by filter conditions: UserDto
+            </summary>
+            <returns>List of UserDto</returns>
+        </member>
+    </members>
+</doc>

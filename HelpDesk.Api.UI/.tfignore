@@ -1,0 +1,22 @@
+﻿# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+# Directories #
+bin/
+obj/
+TestResults/
+\.cr\personal\FavoritesList
+\HelpDesk.Api.DataBase
+\HelpDesk.Api.UI\wwwroot\Elmahlog
+\HelpDesk.Api.UI\wwwroot\Logs
+\.vs\HelpDesk.Api\v17
+\.vs\HelpDesk.Api\FileContentIndex
+\.vs\HelpDesk.Api\DesignTimeBuild
